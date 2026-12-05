@@ -1,0 +1,47 @@
+TEXT FILE ANALYZER - REPORT
+===================================
+Input file: sample.txt
+Generated on: 2026-12-04 22:29:10
+
+FILE STATISTICS
+Lines: 5
+Words: 27
+Characters: 216
+
+UNIQUE WORDS
+analysis, and, automation, contact, data, easy, efficient, file, for, handling, is, it, makes, or, powerful, python, simple, support, to, useful, write
+
+WORD FREQUENCY
+analysis: 1
+and: 2
+automation: 1
+contact: 1
+data: 1
+easy: 1
+efficient: 1
+file: 1
+for: 2
+handling: 1
+is: 3
+it: 1
+makes: 1
+or: 1
+powerful: 1
+python: 3
+simple: 1
+support: 1
+to: 1
+useful: 1
+write: 1
+
+TOP FIVE WORDS
+is: 3
+python: 3
+and: 2
+for: 2
+analysis: 1
+
+EXTRACTED EMAIL IDs
+info@example.com
+help@example.org
+admin@test.net

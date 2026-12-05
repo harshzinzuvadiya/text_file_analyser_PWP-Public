@@ -1,0 +1,5 @@
+Python is easy. Python is powerful.
+It is useful for data analysis and automation.
+Contact: info@example.com
+For support, write to help@example.org or admin@test.net.
+Python makes file handling simple and efficient.
